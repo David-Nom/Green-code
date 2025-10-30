@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>green code</title>
+  <style>
+    /* Tous sur la même page + couleurs sombre */
+    * { margin: 0; padding: 0; }
+    /* ==============================
+   STYLE DU BOUTON DE MENU
+   ============================== */
+#toggle-nav {
+  display: none; /* On cache la case à cocher (utilisée comme déclencheur) */
+}
+
+/* Style visuel du bouton menu */
+.menu-boutton {
+  background-color: #000000; /* Couleur de fond rouge */
+  color: rgb(255, 250, 250);              /* Texte blanc */
+  padding: 10px 20px;         /* Espacement intérieur */
+  border-radius: 8px;         /* Coins arrondis */
+  cursor: pointer;            /* Curseur "main" au survol */
+  font-size: 1rem;            /* Taille du texte */
+  display: inline-block;      /* Pour que le bouton s’affiche correctement */
+  margin: 1rem;               /* Petit espace autour */
+  
+}
+
+
+  /* BARRE DE NAVIGATION CACHÉE */
+nav {
+  background-color: #222; /* Couleur de fond sombre */
+    background-color: #222;
+  color: white;
+  text-align: center;
+  overflow: hidden;          /* Cache le contenu pendant la fermeture */
+  max-height: 0;             /* Fermé par défaut */
+  transition: max-height 1s ease; /* Transition fluide sur 1s */
+  border-radius: 0 0 10px 10px;
+}
+
+/* ==============================
+   AFFICHAGE DU MENU AU CLIC
+   ============================== */
+/* Quand la case à cocher (#toggle-nav) est cochée,
+   on cible la balise <nav> qui vient après (~) */
+#toggle-nav:checked ~ nav {
+  max-height: 15rem; /* Hauteur du menu ouvert */
+}
+    body { background-color: rgba(154, 234, 245, 0.637); color: rgb(255, 251, 251); background-image: url("./image noir/nuage.png");    background-size: contain;}
+    footer { margin-top: 5%; bottom: 0; text-align: center; }
+    h1 { text-align: center;font-size: xx-large; border: solid black 3px; background-image: url("./image noir/Hamburgclub.png"); margin-top: 5rem; background-size: cover; padding: 20%; color: #000000; background-color: #fffcfc; border-radius: 50%;  font-weight: bold;}
+    h2 { text-align: center; margin-top: 10%; margin-bottom: 10%; background-color:#ff4d4d; border: solid black 3px; text-shadow: 1px 5px 3px rgba(0,0,0,0.3);}
+    h3 { text-align: center; margin-bottom: 5%; background-color: rgb(41, 40, 40);}
+    a { text-decoration: none; color: rgb(255, 254, 254); font-size: xx-large; text-decoration: none;}
+    p {transition: transform 0.3s ease; /* animation fluide */}
+    p:hover{  transform: scale(1.2); /* zoom de 20% */}
+    img {  transition: transform 0.3s ease;            /* Permet la transformation */}
+    img:hover{  transform: scale(1.2);/ /* zoom de 20% */}
+    nav ul {
+      display: flex;
+      text-align: center;
+      justify-content: center;
+      background-color: rgb(49, 49, 49);
+      align-items: center;
+      gap: 20px;
+      list-style-type: none; /*enlever les pts li*/
+    }
+    .grille-services {
+      display: flex;                                                
+      text-align: center;                                             
+      background-image: url("./image noir/serviette.png");         
+      background-size: cover;                                 
+      padding-top: 10%;                                          
+      padding-bottom: 10%;
+    }
+    .Dark { background-image: url("./image noir/hamburger.png");}
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <!-- Le label agit comme un bouton cliquable -->
+<label for="toggle-nav" class="menu-boutton" aria-label="Navigation principale">☰ Menu</label>
+
+<!-- Case à cocher cachée qui sert à stocker l’état (ouvert/fermé) -->
+<input type="checkbox" id="toggle-nav">
+    <!-- En-tête du site avec navigation principale -->
+    <nav>
+      <img src="./image noir/vache.png" alt="Représente une image de vache " width="20%"  loading="lazy"></img>
+      <!-- ariale-label -->
+      <ul>
+        <li>
+          <a href="https://www.bing.com/search?pglt=929&q=green+code&cvid=4a5fcd843620413da96289b6e6701edc&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQRRg8MgYICBBFGDzSAQgyMDYxajBqMagCCLACAQ&FORM=ANNTA1&adppc=EDGEBRV&PC=EDGEBRV">À propos</a>
+        </li>
+        <!-- moins de lien -->
+        <li>
+          <a href="https://www.bing.com/search?pglt=929&q=green+code&cvid=4a5fcd843620413da96289b6e6701edc&gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQRRg8MgYICBBFGDzSAQgyMDYxajBqMagCCLACAQ&FORM=ANNTA1&adppc=EDGEBRV&PC=EDGEBRV">Info</a>
+        </li>
+        <!-- moins de lien -->
+      </ul>
+      
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1> </h1>
+      <h2>
+        Un hamburger savoureux composé d’un pain brioché doré, moelleux à l’intérieur et légèrement croustillant à l’extérieur. Au centre, un steak haché 100 % pur bœuf, juteux et parfaitement grillé, dégage un parfum irrésistible.
+Il est accompagné de tranches de fromage fondant, d’une feuille de laitue croquante, de rondelles de tomate fraîche, et d’un soupçon d’oignons caramélisés. </h2>
+    </section>
+
+    <!-- 3 images -->
+    <section aria-label="Service Ventes">
+      <h3>Service Ventes</h3>
+      <div class="grille-services">
+        <article>
+          <!-- png pour respecter le green code -->
+          <img src="./image noir/hamburger.png" alt="Représente un Hamburger" width="20%" loading="lazy"></img>
+          <!-- % pour le responsive -->
+          <p style="color: black;">Hamburger</p>
+        </article>
+
+        <article>
+          <img src="./image noir/hamburger.png" alt="Représente une un Hamburger salée" width="20%" loading="lazy"></img>
+          <p style="color: black;">Hamburger</p>
+        </article>
+
+        <article>
+          <img src="./image noir/hamburger.png" alt="Représente un Hamburger timide" width="20%" loading="lazy"></img>
+          <p style="color: black;">Hamburger</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer aria-label="Créateurs">
+    <p style="color: black; font-weight: bold;">David R 2025 </p>
+    <button class="Dark">Dark</button>
+  </footer>
+<script defer>
+
+
+
+
+
+
+
+
+
+
+//Stockage Variables Dark Mode..
+
+
+let Sombre = document.querySelector(".Dark");
+let h = document.querySelectorAll("h1,h2,h3,.nav");          //  NodeList
+let balisecolor = document.querySelectorAll("a");              //  liens à colorer
+let bar = document.querySelector(".nav") || document.querySelector(".bar"); //  au cas où
+
+
+let clair = localStorage.clair;  // Récuperation du mode par localStorage 
+  if (clair === undefined){ //clair n'hésite pas dans le localstorage on vas donc le définir
+    clair = true
+    }
+   if (clair === "true"){ //local storage n'enregistre que les string pas les booléen
+      clair = true
+    }
+       if (clair === "false"){
+      clair = false
+    }
+console.log("théme",clair); 
+
+
+
+theme(); //appelle
+
+
+
+
+function theme() {
+  
+
+if (!clair){// nuit
+    Sombre.style.backgroundColor = "#222";
+    Sombre.style.color = "white";                                  // 
+    Sombre.innerHTML = "White";                                // cohérent avec ton texte
+    document.body.style.backgroundColor = "black";
+    document.body.style.color = "white";
+
+  
+
+    h.forEach(el => {                                          // boucler sur la NodeList (forEach vas chercher tous les éléments)
+      el.style.backgroundImage = "none";
+      el.style.backgroundColor = "#222";
+      el.style.color = "white";
+    });
+
+    balisecolor.forEach(a => {                                 // boucler sur chaque lien
+      a.style.color = "white";
+    });
+
+  } else {//jour
+    Sombre.style.backgroundColor = "#222";
+    document.body.style.backgroundColor = "white";
+    Sombre.style.color = 'white';
+    Sombre.innerHTML = "Dark";                                 // revenir au libellé initial
+
+    
+    if (bar) bar.style.backgroundColor = "white";              // éviter erreur si null
+
+    h.forEach(el => {                                          // boucler sur la NodeList
+      el.style.color = "black";
+      el.style.backgroundImage = "";
+      el.style.backgroundColor = "white"; 
+    });
+
+    balisecolor.forEach(a => {
+      a.style.color = "black";
+    });
+  }
+}
+//fonctionnaliter bouton changement background
+//Thème clair/sombre persistant via localStorage
+Sombre.onclick = function() {//action quand ont cliquera 
+ 
+  clair = !clair; //on inverse l'état     
+  // On stocke aussi la variable dans le localStorage
+    localStorage.clair = clair;
+
+
+  theme();
+
+
+
+
+
+
+
+
+
+};
+ 
+//fin fonction nuit/jour
+// *** remplacer .mouseover par des écouteurs sur chaque lien
+balisecolor.forEach(a => {
+  a.addEventListener("mouseover", function() { //réaction au click event
+    if (!clair){
+      a.style.color = "green"; // *** juste changer la couleur
+    } else {
+      a.style.color = "black";
+    }
+  });
+  a.addEventListener("mouseout", function() {
+    // *** remettre la couleur selon le thème
+    a.style.color = clair ? "black" : "white";
+  });
+});
+</script>
+  <!-- pas de police arrial google -->
+  <!-- théme sombre -->
+  <!-- pas beaucoup de lien -->
+  <!-- code compacte -->
+  <!-- couleurs écriture sombres -->
+
+  <!-- Mini-projet : version dynamique éco-conçue du site
+
+  Objectif : ajouter une interaction utile mais sobre au site HTML/CSS existant.
+
+  Fonctionnalités demandées
+
+  Menu burger fonctionnel (DOM + eventListener)
+
+  Thème clair/sombre persistant via localStorage
+
+  Chargement différé des images secondaires
+
+  Compteur d’économies : afficher le poids total économisé avec capture d'écran
+  + capture d'écran solution + probléme pendant les étape codages js
+  -->
+
+</body>
+</html>
